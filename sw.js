@@ -1,6 +1,6 @@
 /* Mode hors ligne : garde l'app en mémoire sur le téléphone.
    Change le numéro de VERSION quand tu mets à jour les fichiers. */
-var VERSION = "gabryotron-v1";
+var VERSION = "gabryotron-v2";
 var FILES = ["./", "index.html", "jspdf.umd.min.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", function (e) {
